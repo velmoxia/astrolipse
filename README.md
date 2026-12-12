@@ -1,7 +1,8 @@
 # Astrolipse
 
 **A shared world on the real map of the Earth, where each player leaves a mark.**
-Version 0.1 (build v142), 12 December 2026 · [astrolipse.com](https://astrolipse.com)
+Version 0.1 (build v142), 12 December 2026 · [astrolipse.com](https://astrolipse.com)  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122782.svg)](https://doi.org/10.5281/zenodo.25122782)
 
 Astrolipse is a browser game created by Bernardo Ramos Coelho. Every player is a small 3D character walking, cycling, driving or sailing on the real streets of the world, at real scale. Players see each other live, wave, clap, dance and talk with ready-made phrases. Missions are tied to real problems: planting trees, cleaning rivers and coasts, and caring for endangered animals in places where these problems exist.
 
@@ -38,10 +39,10 @@ It is archived on Zenodo with restricted access, under the DOI below. Anyone can
 `astrolipse-0.1-v142-codigo.zip`
 SHA-256 `e11bad4715f644ff2827d913a0e29e3fcd4fd4b4ba51a0ba6f39100ba5e5ebc4`
 
-**Interested in the code, a partnership or a licence?** Write to **velmoxia@gmail.com**, open an issue in this repository, or use "Request access" on the Zenodo record.
+**Interested in the code, a partnership or a licence?** Write to **velmoxia@gmail.com**, open an issue in this repository, or use "Request access" on the [Zenodo record](https://doi.org/10.5281/zenodo.25122782).
 
 ## Cite
-Ramos Coelho, B. (2026). *Astrolipse: a shared world on the real map of the Earth* (0.1, build v142) [Software]. Zenodo. DOI: *(added after publication)*
+Ramos Coelho, B. (2026). *Astrolipse: a shared world on the real map of the Earth* (0.1, build v142) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25122782
 
 ## Credits
 Map: OpenFreeMap; map data © OpenStreetMap contributors (ODbL). Clouds: EUMETSAT. Routes: OSRM. Music: composed by the author with Suno (paid plan).
