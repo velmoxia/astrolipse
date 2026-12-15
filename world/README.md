@@ -1,5 +1,7 @@
 # Astrolipse World v1.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25248190.svg)](https://doi.org/10.5281/zenodo.25248190)
+
 The map style of [Astrolipse](https://astrolipse.com): the way we draw the real world in the game. Free to use, with credit.
 
 It is a [MapLibre GL](https://maplibre.org) style, in four versions that follow the light of the day: **morning**, **day**, **dusk** and **night**.
@@ -61,6 +63,10 @@ The credit line:
 > Map style: Astrolipse World by Bernardo Ramos Coelho · Velmoxia
 
 The credits for OpenStreetMap, OpenMapTiles and OpenFreeMap are also required. See [CREDITS.md](CREDITS.md).
+
+## Cite
+
+Ramos Coelho, B. (2026). *Astrolipse World: the map style of Astrolipse* (1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25248190
 
 ## Contact
 
