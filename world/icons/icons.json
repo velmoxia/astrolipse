@@ -1,0 +1,116 @@
+{
+ "ax-seta": {
+  "file": "ax-seta.png",
+  "width": 1100,
+  "height": 64,
+  "pixelRatio": 2
+ },
+ "ax-seta-inv": {
+  "file": "ax-seta-inv.png",
+  "width": 1100,
+  "height": 64,
+  "pixelRatio": 2
+ },
+ "vonda": {
+  "file": "vonda.png",
+  "width": 64,
+  "height": 64,
+  "pixelRatio": 1
+ },
+ "vf0": {
+  "file": "vf0.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vf1": {
+  "file": "vf1.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vf2": {
+  "file": "vf2.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vf3": {
+  "file": "vf3.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vn0": {
+  "file": "vn0.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vn1": {
+  "file": "vn1.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vn2": {
+  "file": "vn2.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "vn3": {
+  "file": "vn3.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "va0": {
+  "file": "va0.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "va1": {
+  "file": "va1.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "va2": {
+  "file": "va2.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "va3": {
+  "file": "va3.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "ve0": {
+  "file": "ve0.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "ve1": {
+  "file": "ve1.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "ve2": {
+  "file": "ve2.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ },
+ "ve3": {
+  "file": "ve3.png",
+  "width": 512,
+  "height": 512,
+  "pixelRatio": 1.048
+ }
+}
